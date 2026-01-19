@@ -1,0 +1,63 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --main: #88aaee;
+  --main-foreground: #000000;
+  --background: #dfe5f2;
+  --foreground: #000000;
+  --secondary-background: #ffffff;
+  --border: #000000;
+  --ring: #88aaee;
+  --radius: 5px;
+  --shadow: 4px 4px 0px 0px #000000;
+  --box-shadow-x: 4px;
+  --box-shadow-y: 4px;
+}
+
+* {
+  border-color: var(--border);
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--secondary-background);
+  border: 2px solid var(--border);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--main);
+  border: 2px solid var(--border);
+}
+
+/* Code block styling */
+.prism-code {
+  font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+/* Smooth scrolling for anchor links */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Demo result container */
+.demo-result {
+  min-height: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
